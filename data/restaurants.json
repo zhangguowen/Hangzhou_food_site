@@ -1,6 +1,6 @@
 {
   "siteName": "杭州美食推荐",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "sourcePolicy": "公开来源交叉核验；未完成核验的内容不展示",
   "restaurants": [
     {
@@ -143,7 +143,7 @@
       },
       "recommendationRank": 1,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -838,7 +838,7 @@
       },
       "recommendationRank": 5,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -1491,7 +1491,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -1630,10 +1630,10 @@
       },
       "recommendationRank": 10,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B023B08YIW"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87029012",
       "location": {
@@ -2316,7 +2316,7 @@
       },
       "recommendationRank": 14,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -2787,7 +2787,7 @@
       },
       "recommendationRank": 17,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -2912,7 +2912,7 @@
       },
       "recommendationRank": 18,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -3073,7 +3073,7 @@
       },
       "recommendationRank": 19,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -3543,7 +3543,7 @@
       },
       "recommendationRank": 22,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -3882,7 +3882,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -3996,7 +3996,7 @@
       },
       "recommendationRank": 25,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -4163,7 +4163,7 @@
       },
       "recommendationRank": 26,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -4508,7 +4508,7 @@
       },
       "recommendationRank": 28,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -5017,7 +5017,7 @@
       },
       "recommendationRank": 31,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -5138,11 +5138,11 @@
         "reviewSample": 19.9,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 32,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -5610,7 +5610,7 @@
       },
       "recommendationRank": 35,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -5735,7 +5735,7 @@
       },
       "recommendationRank": 36,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -5860,7 +5860,7 @@
       },
       "recommendationRank": 37,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -6021,7 +6021,7 @@
       },
       "recommendationRank": 38,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -6146,7 +6146,7 @@
       },
       "recommendationRank": 39,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -6275,7 +6275,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -7126,7 +7126,7 @@
       },
       "recommendationRank": 45,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -7287,7 +7287,7 @@
       },
       "recommendationRank": 46,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -8137,7 +8137,7 @@
       },
       "recommendationRank": 51,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -8262,7 +8262,7 @@
       },
       "recommendationRank": 52,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -8555,11 +8555,11 @@
         "reviewSample": 18.4,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 54,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -8684,7 +8684,7 @@
       },
       "recommendationRank": 55,
       "locationCheck": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -9328,7 +9328,7 @@
       },
       "recommendationRank": 59,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -9485,7 +9485,7 @@
       },
       "recommendationRank": 60,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -9782,7 +9782,7 @@
       },
       "recommendationRank": 62,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -9907,7 +9907,7 @@
       },
       "recommendationRank": 63,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -10032,7 +10032,7 @@
       },
       "recommendationRank": 64,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -10193,7 +10193,7 @@
       },
       "recommendationRank": 65,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -10693,7 +10693,7 @@
       },
       "recommendationRank": 68,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -10853,7 +10853,7 @@
       },
       "recommendationRank": 69,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -11014,7 +11014,7 @@
       },
       "recommendationRank": 70,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -11168,7 +11168,7 @@
       },
       "recommendationRank": 71,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -11329,7 +11329,7 @@
       },
       "recommendationRank": 72,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -11655,7 +11655,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -11816,7 +11816,7 @@
       },
       "recommendationRank": 75,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -12150,7 +12150,7 @@
       },
       "recommendationRank": 77,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -12311,7 +12311,7 @@
       },
       "recommendationRank": 78,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -12607,7 +12607,7 @@
       },
       "recommendationRank": 80,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -12767,7 +12767,7 @@
       },
       "recommendationRank": 81,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -13584,7 +13584,7 @@
       },
       "recommendationRank": 86,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -13709,7 +13709,7 @@
       },
       "recommendationRank": 87,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -13863,7 +13863,7 @@
       },
       "recommendationRank": 88,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -14024,7 +14024,7 @@
       },
       "recommendationRank": 89,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -14524,7 +14524,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -15512,7 +15512,7 @@
       },
       "recommendationRank": 98,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -15810,7 +15810,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -16312,7 +16312,7 @@
       },
       "recommendationRank": 103,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -16437,7 +16437,7 @@
       },
       "recommendationRank": 104,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -16562,7 +16562,7 @@
       },
       "recommendationRank": 105,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -16687,7 +16687,7 @@
       },
       "recommendationRank": 106,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -17192,7 +17192,7 @@
       },
       "recommendationRank": 109,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -17526,7 +17526,7 @@
       },
       "recommendationRank": 111,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -17687,7 +17687,7 @@
       },
       "recommendationRank": 112,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -17808,11 +17808,11 @@
         "reviewSample": 10.8,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 113,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -18459,7 +18459,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -19142,7 +19142,7 @@
       },
       "recommendationRank": 121,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -19266,7 +19266,7 @@
       },
       "recommendationRank": 122,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -19427,7 +19427,7 @@
       },
       "recommendationRank": 123,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -19552,7 +19552,7 @@
       },
       "recommendationRank": 124,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -19850,7 +19850,7 @@
       },
       "recommendationRank": 126,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21054,7 +21054,7 @@
       },
       "recommendationRank": 133,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21215,7 +21215,7 @@
       },
       "recommendationRank": 134,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21549,7 +21549,7 @@
       },
       "recommendationRank": 136,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21681,7 +21681,7 @@
       },
       "recommendationRank": 137,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21806,7 +21806,7 @@
       },
       "recommendationRank": 138,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -21929,7 +21929,7 @@
       },
       "recommendationRank": 139,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22086,11 +22086,11 @@
         "reviewSample": 12.7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 140,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22211,11 +22211,11 @@
         "reviewSample": 8.7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 141,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22412,7 +22412,7 @@
         }
       ],
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22537,7 +22537,7 @@
       },
       "recommendationRank": 143,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22697,7 +22697,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -22818,136 +22818,11 @@
         "reviewSample": 7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 145,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
-        "via": "amap-adcode",
-        "adcode": "",
-        "note": "高德未收录同名门店，保留待抽查"
-      }
-    },
-    {
-      "id": "crawl-153508585",
-      "name": "海底捞火锅(武林广场国大城市广场店)",
-      "category": "火锅与串串",
-      "district": "拱墅区",
-      "address": "杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
-      "price": "¥¥¥",
-      "description": "携程美食公开页收录的火锅，人均 ¥121，页面显示 6 条公开点评。",
-      "recommendationReason": "该店在公开页面上的评分、人均和推荐菜均可溯源复核，适合作为火锅与串串的候选。",
-      "reviewSummary": "携程公开页列出 4.7 分及 6 条公开评价。",
-      "mapQuery": "海底捞火锅(武林广场国大城市广场店) 杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
-      "sources": [
-        {
-          "name": "携程美食·海底捞火锅(武林广场国大城市广场店)",
-          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-          "type": "地址、人均、菜单与公开评价"
-        },
-        {
-          "name": "高德地图·门店查询",
-          "url": "https://www.amap.com/search?query=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85(%E6%AD%A6%E6%9E%97%E5%B9%BF%E5%9C%BA%E5%9B%BD%E5%A4%A7%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)%20%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%8B%B1%E5%A2%85%E5%8C%BA%E5%A4%A9%E6%B0%B4%E8%A1%97%E9%81%93%E5%BB%B6%E5%AE%89%E8%B7%AF609%E5%8F%B710F-01%2010F-02",
-          "type": "地图与实时资料"
-        }
-      ],
-      "verifiedAt": "2026-10-29",
-      "rating": "4.7（携程公开评分，可能随时间变化）",
-      "verificationStatus": "verified",
-      "averageSpend": {
-        "amount": 121,
-        "currency": "CNY",
-        "label": "人均 ¥121",
-        "sourceName": "携程美食公开餐厅页",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "averageSpendSources": [
-        {
-          "amount": 121,
-          "currency": "CNY",
-          "label": "人均 ¥121",
-          "sourceName": "携程美食公开餐厅页",
-          "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-          "verifiedAt": "2026-12-02"
-        }
-      ],
-      "spendVerification": {
-        "checkedAt": "2026-12-02",
-        "sourcesChecked": 1,
-        "status": "verified",
-        "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
-      },
-      "featuredDishes": [
-        {
-          "name": "招牌大颗粒虾滑",
-          "price": null
-        },
-        {
-          "name": "捞派肥牛",
-          "price": null
-        },
-        {
-          "name": "捞派捞面",
-          "price": null
-        },
-        {
-          "name": "东星斑",
-          "price": null
-        },
-        {
-          "name": "三鲜火锅",
-          "price": null
-        },
-        {
-          "name": "现炸酥肉",
-          "price": null
-        },
-        {
-          "name": "8秒海带苗",
-          "price": null
-        },
-        {
-          "name": "捞派生鸭血",
-          "price": null
-        }
-      ],
-      "reviewInfo": {
-        "rating": 4.7,
-        "count": 6,
-        "snippets": [
-          "这家店人均一百多，菜量给得挺实在的，我们几个朋友都吃撑了。建议你们人多聚餐的话，可以多点两个硬菜，够吃还热闹。记得早点去，晚了可能要等位。",
-          "中午去的时候店里很安静，阳光从窗户斜斜地照进来，落在木桌上。点了一份招牌鳗鱼饭，慢慢吃着，周围只有餐具轻轻的碰撞声。这种不被打扰的节奏让人很放松，好像时间都慢下来了。",
-          "红油抄手确实外酥里嫩，我之前在别家也吃过，这家皮炸得火候刚好。不过建议你趁热吃，凉了口感差不少。"
-        ],
-        "sourceName": "携程美食公开用户点评",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "image": {
-        "url": "https://dimg04.c-ctrip.com/images/0102912000qygzoc1C377_D_750_450_Q90.jpg?proc=autoorient",
-        "sourceName": "携程美食公开餐厅图片",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "detailVerification": {
-        "checkedAt": "2026-12-02",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "status": "verified",
-        "method": "public-source-extraction",
-        "lastSuccessfulAt": "2026-12-02"
-      },
-      "recommendationScore": 74,
-      "recommendationBreakdown": {
-        "rating": 37.6,
-        "reviewSample": 7,
-        "featuredDishes": 15,
-        "sources": 5,
-        "freshness": 8.9
-      },
-      "recommendationRank": 146,
-      "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23054,7 +22929,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 147,
+      "recommendationRank": 146,
       "averageSpendSources": [
         {
           "amount": 84,
@@ -23072,7 +22947,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23215,7 +23090,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 148,
+      "recommendationRank": 147,
       "averageSpendSources": [
         {
           "amount": 15,
@@ -23233,7 +23108,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23340,7 +23215,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 149,
+      "recommendationRank": 148,
       "averageSpendSources": [
         {
           "amount": 22,
@@ -23358,7 +23233,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23481,9 +23356,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 150,
+      "recommendationRank": 149,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23606,9 +23481,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 151,
+      "recommendationRank": 150,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23731,9 +23606,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 152,
+      "recommendationRank": 151,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -23892,9 +23767,9 @@
         "sources": 5,
         "freshness": 7.9
       },
-      "recommendationRank": 153,
+      "recommendationRank": 152,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24001,7 +23876,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 154,
+      "recommendationRank": 153,
       "averageSpendSources": [
         {
           "amount": 113,
@@ -24019,7 +23894,132 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
+        "checkedAt": "2026-12-03",
+        "via": "amap-adcode",
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
+      }
+    },
+    {
+      "id": "crawl-153508585",
+      "name": "海底捞火锅(武林广场国大城市广场店)",
+      "category": "火锅与串串",
+      "district": "拱墅区",
+      "address": "杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
+      "price": "¥¥¥",
+      "description": "携程美食公开页收录的火锅，人均 ¥121，页面显示 6 条公开点评。",
+      "recommendationReason": "该店在公开页面上的评分、人均和推荐菜均可溯源复核，适合作为火锅与串串的候选。",
+      "reviewSummary": "携程公开页列出 4.7 分及 6 条公开评价。",
+      "mapQuery": "海底捞火锅(武林广场国大城市广场店) 杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
+      "sources": [
+        {
+          "name": "携程美食·海底捞火锅(武林广场国大城市广场店)",
+          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+          "type": "地址、人均、菜单与公开评价"
+        },
+        {
+          "name": "高德地图·门店查询",
+          "url": "https://www.amap.com/search?query=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85(%E6%AD%A6%E6%9E%97%E5%B9%BF%E5%9C%BA%E5%9B%BD%E5%A4%A7%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)%20%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%8B%B1%E5%A2%85%E5%8C%BA%E5%A4%A9%E6%B0%B4%E8%A1%97%E9%81%93%E5%BB%B6%E5%AE%89%E8%B7%AF609%E5%8F%B710F-01%2010F-02",
+          "type": "地图与实时资料"
+        }
+      ],
+      "verifiedAt": "2026-10-29",
+      "rating": "4.7（携程公开评分，可能随时间变化）",
+      "verificationStatus": "verified",
+      "averageSpend": {
+        "amount": 121,
+        "currency": "CNY",
+        "label": "人均 ¥121",
+        "sourceName": "携程美食公开餐厅页",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "averageSpendSources": [
+        {
+          "amount": 121,
+          "currency": "CNY",
+          "label": "人均 ¥121",
+          "sourceName": "携程美食公开餐厅页",
+          "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+          "verifiedAt": "2026-12-02"
+        }
+      ],
+      "spendVerification": {
         "checkedAt": "2026-12-02",
+        "sourcesChecked": 1,
+        "status": "verified",
+        "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
+      },
+      "featuredDishes": [
+        {
+          "name": "招牌大颗粒虾滑",
+          "price": null
+        },
+        {
+          "name": "捞派肥牛",
+          "price": null
+        },
+        {
+          "name": "捞派捞面",
+          "price": null
+        },
+        {
+          "name": "东星斑",
+          "price": null
+        },
+        {
+          "name": "三鲜火锅",
+          "price": null
+        },
+        {
+          "name": "现炸酥肉",
+          "price": null
+        },
+        {
+          "name": "8秒海带苗",
+          "price": null
+        },
+        {
+          "name": "捞派生鸭血",
+          "price": null
+        }
+      ],
+      "reviewInfo": {
+        "rating": 4.7,
+        "count": 6,
+        "snippets": [
+          "这家店人均一百多，菜量给得挺实在的，我们几个朋友都吃撑了。建议你们人多聚餐的话，可以多点两个硬菜，够吃还热闹。记得早点去，晚了可能要等位。",
+          "中午去的时候店里很安静，阳光从窗户斜斜地照进来，落在木桌上。点了一份招牌鳗鱼饭，慢慢吃着，周围只有餐具轻轻的碰撞声。这种不被打扰的节奏让人很放松，好像时间都慢下来了。",
+          "红油抄手确实外酥里嫩，我之前在别家也吃过，这家皮炸得火候刚好。不过建议你趁热吃，凉了口感差不少。"
+        ],
+        "sourceName": "携程美食公开用户点评",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "image": {
+        "url": "https://dimg04.c-ctrip.com/images/0102912000qygzoc1C377_D_750_450_Q90.jpg?proc=autoorient",
+        "sourceName": "携程美食公开餐厅图片",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "detailVerification": {
+        "checkedAt": "2026-12-02",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "status": "verified",
+        "method": "public-source-extraction",
+        "lastSuccessfulAt": "2026-12-02"
+      },
+      "recommendationScore": 73,
+      "recommendationBreakdown": {
+        "rating": 37.6,
+        "reviewSample": 7,
+        "featuredDishes": 15,
+        "sources": 5,
+        "freshness": 8.8
+      },
+      "recommendationRank": 154,
+      "locationCheck": {
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24144,7 +24144,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24269,7 +24269,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24394,7 +24394,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24519,10 +24519,10 @@
       },
       "recommendationRank": 158,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0GR0ZVGB5"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18072878211",
       "location": {
@@ -24680,7 +24680,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -24805,10 +24805,10 @@
       },
       "recommendationRank": 160,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0LB9UTN4R"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13216152056",
       "location": {
@@ -24965,10 +24965,10 @@
       },
       "recommendationRank": 161,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0LGP5N7YM"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13958198407",
       "location": {
@@ -25126,10 +25126,10 @@
       },
       "recommendationRank": 162,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0LBFGTU1P"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-89368888",
       "location": {
@@ -25280,7 +25280,7 @@
       },
       "recommendationRank": 163,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -25403,10 +25403,10 @@
       },
       "recommendationRank": 164,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0K1JMF89B"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15336537020",
       "location": {
@@ -25570,10 +25570,10 @@
       },
       "recommendationRank": 165,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B023B13ZVP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88281999",
       "location": {
@@ -25724,7 +25724,7 @@
       },
       "recommendationRank": 166,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -25849,7 +25849,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -26010,7 +26010,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -26135,10 +26135,10 @@
       },
       "recommendationRank": 169,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330108",
-        "poiId": "B0JK655LKE"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "17557292077",
       "location": {
@@ -26295,7 +26295,7 @@
       },
       "recommendationRank": 170,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -26420,10 +26420,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0GKY1LDQS"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18069877988",
       "location": {
@@ -26580,10 +26580,10 @@
       },
       "recommendationRank": 172,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0LD5H6OX7"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13634128917;15068178441;17682323081",
       "location": {
@@ -26740,7 +26740,7 @@
       },
       "recommendationRank": 173,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -26864,10 +26864,10 @@
       },
       "recommendationRank": 174,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKRFGJJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15824117258;19106755153",
       "location": {
@@ -27023,10 +27023,10 @@
       },
       "recommendationRank": 175,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0HGPRTULC"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "19157857008",
       "location": {
@@ -27357,10 +27357,10 @@
       },
       "recommendationRank": 177,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFI11QP0"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13735559492;15869147823",
       "location": {
@@ -27509,10 +27509,10 @@
       },
       "recommendationRank": 178,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0GRB7GNUZ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88739917;15557140152",
       "location": {
@@ -27670,10 +27670,10 @@
       },
       "recommendationRank": 179,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0JA9KGCFK"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18958114626",
       "location": {
@@ -27830,10 +27830,10 @@
       },
       "recommendationRank": 180,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFJCSFTP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13221817017;13738010017",
       "location": {
@@ -27989,7 +27989,7 @@
       },
       "recommendationRank": 181,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -28114,10 +28114,10 @@
       },
       "recommendationRank": 182,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFJC8J55"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-61116666",
       "location": {
@@ -28274,7 +28274,7 @@
       },
       "recommendationRank": 183,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -28399,7 +28399,7 @@
       },
       "recommendationRank": 184,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -28524,10 +28524,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0FFLCKNQI"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86793777;0571-87777878;13958138989",
       "location": {
@@ -28681,11 +28681,11 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 186,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -28810,7 +28810,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -28935,7 +28935,7 @@
       },
       "recommendationRank": 188,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -29056,14 +29056,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 189,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0JKH7B8JP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "19157768680",
       "location": {
@@ -29221,10 +29221,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKBCZWC"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15988120608;18552146714",
       "location": {
@@ -29380,7 +29380,7 @@
       },
       "recommendationRank": 191,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -29503,7 +29503,7 @@
       },
       "recommendationRank": 192,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -29628,10 +29628,10 @@
       },
       "recommendationRank": 193,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0FFLNOHRG"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-28058888",
       "location": {
@@ -29788,7 +29788,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -29913,7 +29913,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -30038,10 +30038,10 @@
       },
       "recommendationRank": 196,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0GUJUPHGB"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13858167600",
       "location": {
@@ -30198,7 +30198,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -30323,7 +30323,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -30448,7 +30448,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -30573,10 +30573,10 @@
       },
       "recommendationRank": 200,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFF2Z4YO"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15867130576;15906609331",
       "location": {
@@ -30734,10 +30734,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0IA370D0O"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18616940061",
       "location": {
@@ -30895,7 +30895,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -31020,10 +31020,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0GKVZ1O4T"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87975777",
       "location": {
@@ -31181,10 +31181,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0G2MKTUH4"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87318898",
       "location": {
@@ -31340,10 +31340,10 @@
       },
       "recommendationRank": 205,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0GDUZ4OV9"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18969064100",
       "location": {
@@ -31499,10 +31499,10 @@
       },
       "recommendationRank": 206,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0MA1ZDUVO"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "location": {
         "lng": 119.828212,
@@ -31656,10 +31656,10 @@
       },
       "recommendationRank": 207,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0GKN45YR8"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13325710600",
       "location": {
@@ -31815,10 +31815,10 @@
       },
       "recommendationRank": 208,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0I0CMFOQH"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15606527888",
       "location": {
@@ -31973,10 +31973,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0G1BZ9IQY"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15355015370;15394271559",
       "location": {
@@ -32132,7 +32132,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -32261,10 +32261,10 @@
       },
       "recommendationRank": 211,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0LG5RXK2D"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-89995266",
       "location": {
@@ -32422,7 +32422,7 @@
       },
       "recommendationRank": 212,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -32547,7 +32547,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -32672,10 +32672,10 @@
       },
       "recommendationRank": 214,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFF5MXFT"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13868154894;15356166201",
       "location": {
@@ -32819,7 +32819,7 @@
       },
       "recommendationRank": 215,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -32944,7 +32944,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -33069,10 +33069,10 @@
       },
       "recommendationRank": 217,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0FFMEP2N1"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18857133266",
       "location": {
@@ -33222,11 +33222,11 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 218,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -33524,7 +33524,7 @@
       },
       "recommendationRank": 220,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -33649,7 +33649,7 @@
       },
       "recommendationRank": 221,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -33774,10 +33774,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330109",
-        "poiId": "B0JRPONVYT"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "4000100100",
       "location": {
@@ -33934,10 +33934,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0GKAS1E0K"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13925242106;4006033888",
       "location": {
@@ -34095,7 +34095,7 @@
       },
       "recommendationRank": 224,
       "locationCheck": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -34220,7 +34220,7 @@
       },
       "recommendationRank": 225,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -34345,10 +34345,10 @@
       },
       "recommendationRank": 226,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0LGD5IPNJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18057159739",
       "location": {
@@ -34542,10 +34542,10 @@
         }
       ],
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0IA17XWUU"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       }
     },
     {
@@ -34667,7 +34667,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -34791,7 +34791,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -34912,7 +34912,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -35037,10 +35037,10 @@
       },
       "recommendationRank": 231,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFHEDJ32"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88505005;15158810581",
       "location": {
@@ -35197,10 +35197,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330109",
-        "poiId": "B0H0XC49MY"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "16628743082",
       "location": {
@@ -41068,7 +41068,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -41193,7 +41193,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -41318,10 +41318,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKL1CRU"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88951386",
       "location": {
@@ -41479,10 +41479,10 @@
       },
       "recommendationRank": 272,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFILGZJR"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85235332",
       "location": {
@@ -41640,7 +41640,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -41765,7 +41765,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -41890,10 +41890,10 @@
       },
       "recommendationRank": 275,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFLNKIJF"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86218800",
       "location": {
@@ -42050,10 +42050,10 @@
       },
       "recommendationRank": 276,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0IUHORD7H"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15168257844",
       "location": {
@@ -42216,7 +42216,7 @@
       },
       "recommendationRank": 277,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -42340,7 +42340,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -62062,10 +62062,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0GKUGFPS3"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87077737",
       "location": {
@@ -62219,14 +62219,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 404,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0IUJMJS8M"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85153381",
       "location": {
@@ -62384,10 +62384,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0FFKSYP8Z"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "location": {
         "lng": 120.304925,
@@ -62544,7 +62544,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -84610,7 +84610,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -84733,10 +84733,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0J6A6RSSB"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "4000100100",
       "location": {
@@ -84894,7 +84894,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -98203,7 +98203,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -107065,10 +107065,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0IA3ZT6DH"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13221825026;19357321022",
       "location": {
@@ -107224,10 +107224,10 @@
       },
       "recommendationRank": 691,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0KGLANZRJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13394946113",
       "location": {
@@ -113661,14 +113661,14 @@
         "reviewSample": 7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 733,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFGAR14I"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86697681",
       "location": {
@@ -113824,7 +113824,7 @@
       },
       "recommendationRank": 734,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -113947,7 +113947,7 @@
       },
       "recommendationRank": 735,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -114070,7 +114070,7 @@
       },
       "recommendationRank": 736,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -120671,7 +120671,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -131710,14 +131710,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 855,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0FFKIZKYX"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85232097",
       "location": {
@@ -138462,7 +138462,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -219701,7 +219701,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1509
     },
@@ -229470,7 +229470,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1591
     },
@@ -229554,7 +229554,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1592
     },
@@ -230525,7 +230525,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1601
     },
@@ -231770,7 +231770,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1612
     },
@@ -232297,7 +232297,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1617
     },
@@ -232465,7 +232465,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1619
     },
@@ -240491,7 +240491,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1685
     },
@@ -246181,7 +246181,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1733
     },
@@ -246744,7 +246744,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1738
     },
@@ -247661,7 +247661,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1746
     },
@@ -251118,7 +251118,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1775
     },
@@ -254997,7 +254997,7 @@
       },
       "recommendationRank": 1,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -255692,7 +255692,7 @@
       },
       "recommendationRank": 5,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -256345,7 +256345,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -256484,10 +256484,10 @@
       },
       "recommendationRank": 10,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B023B08YIW"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87029012",
       "location": {
@@ -257170,7 +257170,7 @@
       },
       "recommendationRank": 14,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -257641,7 +257641,7 @@
       },
       "recommendationRank": 17,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -257766,7 +257766,7 @@
       },
       "recommendationRank": 18,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -257927,7 +257927,7 @@
       },
       "recommendationRank": 19,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -258397,7 +258397,7 @@
       },
       "recommendationRank": 22,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -258736,7 +258736,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -258850,7 +258850,7 @@
       },
       "recommendationRank": 25,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -259017,7 +259017,7 @@
       },
       "recommendationRank": 26,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -259362,7 +259362,7 @@
       },
       "recommendationRank": 28,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -259871,7 +259871,7 @@
       },
       "recommendationRank": 31,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -259992,11 +259992,11 @@
         "reviewSample": 19.9,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 32,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -260464,7 +260464,7 @@
       },
       "recommendationRank": 35,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -260589,7 +260589,7 @@
       },
       "recommendationRank": 36,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -260714,7 +260714,7 @@
       },
       "recommendationRank": 37,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -260875,7 +260875,7 @@
       },
       "recommendationRank": 38,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -261000,7 +261000,7 @@
       },
       "recommendationRank": 39,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -261129,7 +261129,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -261980,7 +261980,7 @@
       },
       "recommendationRank": 45,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -262141,7 +262141,7 @@
       },
       "recommendationRank": 46,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -262991,7 +262991,7 @@
       },
       "recommendationRank": 51,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -263116,7 +263116,7 @@
       },
       "recommendationRank": 52,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -263409,11 +263409,11 @@
         "reviewSample": 18.4,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 54,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -263538,7 +263538,7 @@
       },
       "recommendationRank": 55,
       "locationCheck": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -264182,7 +264182,7 @@
       },
       "recommendationRank": 59,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -264339,7 +264339,7 @@
       },
       "recommendationRank": 60,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -264636,7 +264636,7 @@
       },
       "recommendationRank": 62,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -264761,7 +264761,7 @@
       },
       "recommendationRank": 63,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -264886,7 +264886,7 @@
       },
       "recommendationRank": 64,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -265047,7 +265047,7 @@
       },
       "recommendationRank": 65,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -265547,7 +265547,7 @@
       },
       "recommendationRank": 68,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -265707,7 +265707,7 @@
       },
       "recommendationRank": 69,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -265868,7 +265868,7 @@
       },
       "recommendationRank": 70,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -266022,7 +266022,7 @@
       },
       "recommendationRank": 71,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -266183,7 +266183,7 @@
       },
       "recommendationRank": 72,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -266509,7 +266509,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -266670,7 +266670,7 @@
       },
       "recommendationRank": 75,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -267004,7 +267004,7 @@
       },
       "recommendationRank": 77,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -267165,7 +267165,7 @@
       },
       "recommendationRank": 78,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -267461,7 +267461,7 @@
       },
       "recommendationRank": 80,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -267621,7 +267621,7 @@
       },
       "recommendationRank": 81,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -268438,7 +268438,7 @@
       },
       "recommendationRank": 86,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -268563,7 +268563,7 @@
       },
       "recommendationRank": 87,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -268717,7 +268717,7 @@
       },
       "recommendationRank": 88,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -268878,7 +268878,7 @@
       },
       "recommendationRank": 89,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -269378,7 +269378,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -270366,7 +270366,7 @@
       },
       "recommendationRank": 98,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -270664,7 +270664,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -271166,7 +271166,7 @@
       },
       "recommendationRank": 103,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -271291,7 +271291,7 @@
       },
       "recommendationRank": 104,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -271416,7 +271416,7 @@
       },
       "recommendationRank": 105,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -271541,7 +271541,7 @@
       },
       "recommendationRank": 106,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -272046,7 +272046,7 @@
       },
       "recommendationRank": 109,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -272380,7 +272380,7 @@
       },
       "recommendationRank": 111,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -272541,7 +272541,7 @@
       },
       "recommendationRank": 112,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -272662,11 +272662,11 @@
         "reviewSample": 10.8,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 113,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -273313,7 +273313,7 @@
         "lastSuccessfulAt": "2026-12-02"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -273996,7 +273996,7 @@
       },
       "recommendationRank": 121,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -274120,7 +274120,7 @@
       },
       "recommendationRank": 122,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -274281,7 +274281,7 @@
       },
       "recommendationRank": 123,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -274406,7 +274406,7 @@
       },
       "recommendationRank": 124,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -274704,7 +274704,7 @@
       },
       "recommendationRank": 126,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -275908,7 +275908,7 @@
       },
       "recommendationRank": 133,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276069,7 +276069,7 @@
       },
       "recommendationRank": 134,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276403,7 +276403,7 @@
       },
       "recommendationRank": 136,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276535,7 +276535,7 @@
       },
       "recommendationRank": 137,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276660,7 +276660,7 @@
       },
       "recommendationRank": 138,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276783,7 +276783,7 @@
       },
       "recommendationRank": 139,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -276940,11 +276940,11 @@
         "reviewSample": 12.7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 140,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277065,11 +277065,11 @@
         "reviewSample": 8.7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 141,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277266,7 +277266,7 @@
         }
       ],
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277391,7 +277391,7 @@
       },
       "recommendationRank": 143,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277551,7 +277551,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277672,136 +277672,11 @@
         "reviewSample": 7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 145,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
-        "via": "amap-adcode",
-        "adcode": "",
-        "note": "高德未收录同名门店，保留待抽查"
-      }
-    },
-    {
-      "id": "crawl-153508585",
-      "name": "海底捞火锅(武林广场国大城市广场店)",
-      "category": "火锅与串串",
-      "district": "拱墅区",
-      "address": "杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
-      "price": "¥¥¥",
-      "description": "携程美食公开页收录的火锅，人均 ¥121，页面显示 6 条公开点评。",
-      "recommendationReason": "该店在公开页面上的评分、人均和推荐菜均可溯源复核，适合作为火锅与串串的候选。",
-      "reviewSummary": "携程公开页列出 4.7 分及 6 条公开评价。",
-      "mapQuery": "海底捞火锅(武林广场国大城市广场店) 杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
-      "sources": [
-        {
-          "name": "携程美食·海底捞火锅(武林广场国大城市广场店)",
-          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-          "type": "地址、人均、菜单与公开评价"
-        },
-        {
-          "name": "高德地图·门店查询",
-          "url": "https://www.amap.com/search?query=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85(%E6%AD%A6%E6%9E%97%E5%B9%BF%E5%9C%BA%E5%9B%BD%E5%A4%A7%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)%20%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%8B%B1%E5%A2%85%E5%8C%BA%E5%A4%A9%E6%B0%B4%E8%A1%97%E9%81%93%E5%BB%B6%E5%AE%89%E8%B7%AF609%E5%8F%B710F-01%2010F-02",
-          "type": "地图与实时资料"
-        }
-      ],
-      "verifiedAt": "2026-10-29",
-      "rating": "4.7（携程公开评分，可能随时间变化）",
-      "verificationStatus": "verified",
-      "averageSpend": {
-        "amount": 121,
-        "currency": "CNY",
-        "label": "人均 ¥121",
-        "sourceName": "携程美食公开餐厅页",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "averageSpendSources": [
-        {
-          "amount": 121,
-          "currency": "CNY",
-          "label": "人均 ¥121",
-          "sourceName": "携程美食公开餐厅页",
-          "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-          "verifiedAt": "2026-12-02"
-        }
-      ],
-      "spendVerification": {
-        "checkedAt": "2026-12-02",
-        "sourcesChecked": 1,
-        "status": "verified",
-        "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
-      },
-      "featuredDishes": [
-        {
-          "name": "招牌大颗粒虾滑",
-          "price": null
-        },
-        {
-          "name": "捞派肥牛",
-          "price": null
-        },
-        {
-          "name": "捞派捞面",
-          "price": null
-        },
-        {
-          "name": "东星斑",
-          "price": null
-        },
-        {
-          "name": "三鲜火锅",
-          "price": null
-        },
-        {
-          "name": "现炸酥肉",
-          "price": null
-        },
-        {
-          "name": "8秒海带苗",
-          "price": null
-        },
-        {
-          "name": "捞派生鸭血",
-          "price": null
-        }
-      ],
-      "reviewInfo": {
-        "rating": 4.7,
-        "count": 6,
-        "snippets": [
-          "这家店人均一百多，菜量给得挺实在的，我们几个朋友都吃撑了。建议你们人多聚餐的话，可以多点两个硬菜，够吃还热闹。记得早点去，晚了可能要等位。",
-          "中午去的时候店里很安静，阳光从窗户斜斜地照进来，落在木桌上。点了一份招牌鳗鱼饭，慢慢吃着，周围只有餐具轻轻的碰撞声。这种不被打扰的节奏让人很放松，好像时间都慢下来了。",
-          "红油抄手确实外酥里嫩，我之前在别家也吃过，这家皮炸得火候刚好。不过建议你趁热吃，凉了口感差不少。"
-        ],
-        "sourceName": "携程美食公开用户点评",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "image": {
-        "url": "https://dimg04.c-ctrip.com/images/0102912000qygzoc1C377_D_750_450_Q90.jpg?proc=autoorient",
-        "sourceName": "携程美食公开餐厅图片",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "verifiedAt": "2026-12-02"
-      },
-      "detailVerification": {
-        "checkedAt": "2026-12-02",
-        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
-        "status": "verified",
-        "method": "public-source-extraction",
-        "lastSuccessfulAt": "2026-12-02"
-      },
-      "recommendationScore": 74,
-      "recommendationBreakdown": {
-        "rating": 37.6,
-        "reviewSample": 7,
-        "featuredDishes": 15,
-        "sources": 5,
-        "freshness": 8.9
-      },
-      "recommendationRank": 146,
-      "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -277908,7 +277783,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 147,
+      "recommendationRank": 146,
       "averageSpendSources": [
         {
           "amount": 84,
@@ -277926,7 +277801,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278069,7 +277944,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 148,
+      "recommendationRank": 147,
       "averageSpendSources": [
         {
           "amount": 15,
@@ -278087,7 +277962,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278194,7 +278069,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 149,
+      "recommendationRank": 148,
       "averageSpendSources": [
         {
           "amount": 22,
@@ -278212,7 +278087,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278335,9 +278210,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 150,
+      "recommendationRank": 149,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278460,9 +278335,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 151,
+      "recommendationRank": 150,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278585,9 +278460,9 @@
         "sources": 5,
         "freshness": 8.9
       },
-      "recommendationRank": 152,
+      "recommendationRank": 151,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278746,9 +278621,9 @@
         "sources": 5,
         "freshness": 7.9
       },
-      "recommendationRank": 153,
+      "recommendationRank": 152,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278855,7 +278730,7 @@
         "sources": 5,
         "freshness": 7.8
       },
-      "recommendationRank": 154,
+      "recommendationRank": 153,
       "averageSpendSources": [
         {
           "amount": 113,
@@ -278873,7 +278748,132 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
+        "checkedAt": "2026-12-03",
+        "via": "amap-adcode",
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
+      }
+    },
+    {
+      "id": "crawl-153508585",
+      "name": "海底捞火锅(武林广场国大城市广场店)",
+      "category": "火锅与串串",
+      "district": "拱墅区",
+      "address": "杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
+      "price": "¥¥¥",
+      "description": "携程美食公开页收录的火锅，人均 ¥121，页面显示 6 条公开点评。",
+      "recommendationReason": "该店在公开页面上的评分、人均和推荐菜均可溯源复核，适合作为火锅与串串的候选。",
+      "reviewSummary": "携程公开页列出 4.7 分及 6 条公开评价。",
+      "mapQuery": "海底捞火锅(武林广场国大城市广场店) 杭州市浙江省杭州市拱墅区天水街道延安路609号10F-01 10F-02",
+      "sources": [
+        {
+          "name": "携程美食·海底捞火锅(武林广场国大城市广场店)",
+          "url": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+          "type": "地址、人均、菜单与公开评价"
+        },
+        {
+          "name": "高德地图·门店查询",
+          "url": "https://www.amap.com/search?query=%E6%B5%B7%E5%BA%95%E6%8D%9E%E7%81%AB%E9%94%85(%E6%AD%A6%E6%9E%97%E5%B9%BF%E5%9C%BA%E5%9B%BD%E5%A4%A7%E5%9F%8E%E5%B8%82%E5%B9%BF%E5%9C%BA%E5%BA%97)%20%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E6%8B%B1%E5%A2%85%E5%8C%BA%E5%A4%A9%E6%B0%B4%E8%A1%97%E9%81%93%E5%BB%B6%E5%AE%89%E8%B7%AF609%E5%8F%B710F-01%2010F-02",
+          "type": "地图与实时资料"
+        }
+      ],
+      "verifiedAt": "2026-10-29",
+      "rating": "4.7（携程公开评分，可能随时间变化）",
+      "verificationStatus": "verified",
+      "averageSpend": {
+        "amount": 121,
+        "currency": "CNY",
+        "label": "人均 ¥121",
+        "sourceName": "携程美食公开餐厅页",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "averageSpendSources": [
+        {
+          "amount": 121,
+          "currency": "CNY",
+          "label": "人均 ¥121",
+          "sourceName": "携程美食公开餐厅页",
+          "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+          "verifiedAt": "2026-12-02"
+        }
+      ],
+      "spendVerification": {
         "checkedAt": "2026-12-02",
+        "sourcesChecked": 1,
+        "status": "verified",
+        "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
+      },
+      "featuredDishes": [
+        {
+          "name": "招牌大颗粒虾滑",
+          "price": null
+        },
+        {
+          "name": "捞派肥牛",
+          "price": null
+        },
+        {
+          "name": "捞派捞面",
+          "price": null
+        },
+        {
+          "name": "东星斑",
+          "price": null
+        },
+        {
+          "name": "三鲜火锅",
+          "price": null
+        },
+        {
+          "name": "现炸酥肉",
+          "price": null
+        },
+        {
+          "name": "8秒海带苗",
+          "price": null
+        },
+        {
+          "name": "捞派生鸭血",
+          "price": null
+        }
+      ],
+      "reviewInfo": {
+        "rating": 4.7,
+        "count": 6,
+        "snippets": [
+          "这家店人均一百多，菜量给得挺实在的，我们几个朋友都吃撑了。建议你们人多聚餐的话，可以多点两个硬菜，够吃还热闹。记得早点去，晚了可能要等位。",
+          "中午去的时候店里很安静，阳光从窗户斜斜地照进来，落在木桌上。点了一份招牌鳗鱼饭，慢慢吃着，周围只有餐具轻轻的碰撞声。这种不被打扰的节奏让人很放松，好像时间都慢下来了。",
+          "红油抄手确实外酥里嫩，我之前在别家也吃过，这家皮炸得火候刚好。不过建议你趁热吃，凉了口感差不少。"
+        ],
+        "sourceName": "携程美食公开用户点评",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "image": {
+        "url": "https://dimg04.c-ctrip.com/images/0102912000qygzoc1C377_D_750_450_Q90.jpg?proc=autoorient",
+        "sourceName": "携程美食公开餐厅图片",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "verifiedAt": "2026-12-02"
+      },
+      "detailVerification": {
+        "checkedAt": "2026-12-02",
+        "sourceUrl": "https://gs.ctrip.com/html5/you/foods/fooddetail/14/153508585.html",
+        "status": "verified",
+        "method": "public-source-extraction",
+        "lastSuccessfulAt": "2026-12-02"
+      },
+      "recommendationScore": 73,
+      "recommendationBreakdown": {
+        "rating": 37.6,
+        "reviewSample": 7,
+        "featuredDishes": 15,
+        "sources": 5,
+        "freshness": 8.8
+      },
+      "recommendationRank": 154,
+      "locationCheck": {
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -278998,7 +278998,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -279123,7 +279123,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -279248,7 +279248,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -279373,10 +279373,10 @@
       },
       "recommendationRank": 158,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0GR0ZVGB5"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18072878211",
       "location": {
@@ -279534,7 +279534,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -279659,10 +279659,10 @@
       },
       "recommendationRank": 160,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0LB9UTN4R"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13216152056",
       "location": {
@@ -279819,10 +279819,10 @@
       },
       "recommendationRank": 161,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0LGP5N7YM"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13958198407",
       "location": {
@@ -279980,10 +279980,10 @@
       },
       "recommendationRank": 162,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0LBFGTU1P"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-89368888",
       "location": {
@@ -280134,7 +280134,7 @@
       },
       "recommendationRank": 163,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -280257,10 +280257,10 @@
       },
       "recommendationRank": 164,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0K1JMF89B"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15336537020",
       "location": {
@@ -280424,10 +280424,10 @@
       },
       "recommendationRank": 165,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B023B13ZVP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88281999",
       "location": {
@@ -280578,7 +280578,7 @@
       },
       "recommendationRank": 166,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -280703,7 +280703,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -280864,7 +280864,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -280989,10 +280989,10 @@
       },
       "recommendationRank": 169,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330108",
-        "poiId": "B0JK655LKE"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "17557292077",
       "location": {
@@ -281149,7 +281149,7 @@
       },
       "recommendationRank": 170,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -281274,10 +281274,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0GKY1LDQS"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18069877988",
       "location": {
@@ -281434,10 +281434,10 @@
       },
       "recommendationRank": 172,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0LD5H6OX7"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13634128917;15068178441;17682323081",
       "location": {
@@ -281594,7 +281594,7 @@
       },
       "recommendationRank": 173,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -281718,10 +281718,10 @@
       },
       "recommendationRank": 174,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKRFGJJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15824117258;19106755153",
       "location": {
@@ -281877,10 +281877,10 @@
       },
       "recommendationRank": 175,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0HGPRTULC"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "19157857008",
       "location": {
@@ -282211,10 +282211,10 @@
       },
       "recommendationRank": 177,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFI11QP0"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13735559492;15869147823",
       "location": {
@@ -282363,10 +282363,10 @@
       },
       "recommendationRank": 178,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0GRB7GNUZ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88739917;15557140152",
       "location": {
@@ -282524,10 +282524,10 @@
       },
       "recommendationRank": 179,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0JA9KGCFK"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18958114626",
       "location": {
@@ -282684,10 +282684,10 @@
       },
       "recommendationRank": 180,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFJCSFTP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13221817017;13738010017",
       "location": {
@@ -282843,7 +282843,7 @@
       },
       "recommendationRank": 181,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -282968,10 +282968,10 @@
       },
       "recommendationRank": 182,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFJC8J55"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-61116666",
       "location": {
@@ -283128,7 +283128,7 @@
       },
       "recommendationRank": 183,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -283253,7 +283253,7 @@
       },
       "recommendationRank": 184,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -283378,10 +283378,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0FFLCKNQI"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86793777;0571-87777878;13958138989",
       "location": {
@@ -283535,11 +283535,11 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 186,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -283664,7 +283664,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -283789,7 +283789,7 @@
       },
       "recommendationRank": 188,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -283910,14 +283910,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 189,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0JKH7B8JP"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "19157768680",
       "location": {
@@ -284075,10 +284075,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKBCZWC"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15988120608;18552146714",
       "location": {
@@ -284234,7 +284234,7 @@
       },
       "recommendationRank": 191,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -284357,7 +284357,7 @@
       },
       "recommendationRank": 192,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -284482,10 +284482,10 @@
       },
       "recommendationRank": 193,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0FFLNOHRG"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-28058888",
       "location": {
@@ -284642,7 +284642,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -284767,7 +284767,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -284892,10 +284892,10 @@
       },
       "recommendationRank": 196,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0GUJUPHGB"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13858167600",
       "location": {
@@ -285052,7 +285052,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -285177,7 +285177,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -285302,7 +285302,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -285427,10 +285427,10 @@
       },
       "recommendationRank": 200,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0FFF2Z4YO"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15867130576;15906609331",
       "location": {
@@ -285588,10 +285588,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0IA370D0O"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18616940061",
       "location": {
@@ -285749,7 +285749,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -285874,10 +285874,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0GKVZ1O4T"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87975777",
       "location": {
@@ -286035,10 +286035,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0G2MKTUH4"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87318898",
       "location": {
@@ -286194,10 +286194,10 @@
       },
       "recommendationRank": 205,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330114",
-        "poiId": "B0GDUZ4OV9"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18969064100",
       "location": {
@@ -286353,10 +286353,10 @@
       },
       "recommendationRank": 206,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0MA1ZDUVO"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "location": {
         "lng": 119.828212,
@@ -286510,10 +286510,10 @@
       },
       "recommendationRank": 207,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0GKN45YR8"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13325710600",
       "location": {
@@ -286669,10 +286669,10 @@
       },
       "recommendationRank": 208,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0I0CMFOQH"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15606527888",
       "location": {
@@ -286827,10 +286827,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0G1BZ9IQY"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15355015370;15394271559",
       "location": {
@@ -286986,7 +286986,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -287115,10 +287115,10 @@
       },
       "recommendationRank": 211,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0LG5RXK2D"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-89995266",
       "location": {
@@ -287276,7 +287276,7 @@
       },
       "recommendationRank": 212,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -287401,7 +287401,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -287526,10 +287526,10 @@
       },
       "recommendationRank": 214,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFF5MXFT"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13868154894;15356166201",
       "location": {
@@ -287673,7 +287673,7 @@
       },
       "recommendationRank": 215,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -287798,7 +287798,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -287923,10 +287923,10 @@
       },
       "recommendationRank": 217,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0FFMEP2N1"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18857133266",
       "location": {
@@ -288076,11 +288076,11 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 218,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -288378,7 +288378,7 @@
       },
       "recommendationRank": 220,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -288503,7 +288503,7 @@
       },
       "recommendationRank": 221,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -288628,10 +288628,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330109",
-        "poiId": "B0JRPONVYT"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "4000100100",
       "location": {
@@ -288788,10 +288788,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0GKAS1E0K"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13925242106;4006033888",
       "location": {
@@ -288949,7 +288949,7 @@
       },
       "recommendationRank": 224,
       "locationCheck": {
-        "checkedAt": "2026-11-27",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -289074,7 +289074,7 @@
       },
       "recommendationRank": 225,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -289199,10 +289199,10 @@
       },
       "recommendationRank": 226,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330112",
-        "poiId": "B0LGD5IPNJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "18057159739",
       "location": {
@@ -289396,10 +289396,10 @@
         }
       ],
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0IA17XWUU"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       }
     },
     {
@@ -289521,7 +289521,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -289645,7 +289645,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -289766,7 +289766,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -289891,10 +289891,10 @@
       },
       "recommendationRank": 231,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFHEDJ32"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88505005;15158810581",
       "location": {
@@ -290051,10 +290051,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330109",
-        "poiId": "B0H0XC49MY"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "16628743082",
       "location": {
@@ -295922,7 +295922,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -296047,7 +296047,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -296172,10 +296172,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFKL1CRU"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-88951386",
       "location": {
@@ -296333,10 +296333,10 @@
       },
       "recommendationRank": 272,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFILGZJR"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85235332",
       "location": {
@@ -296494,7 +296494,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -296619,7 +296619,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -296744,10 +296744,10 @@
       },
       "recommendationRank": 275,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0FFLNKIJF"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86218800",
       "location": {
@@ -296904,10 +296904,10 @@
       },
       "recommendationRank": 276,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0IUHORD7H"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "15168257844",
       "location": {
@@ -297070,7 +297070,7 @@
       },
       "recommendationRank": 277,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -297194,7 +297194,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -316916,10 +316916,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0GKUGFPS3"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-87077737",
       "location": {
@@ -317073,14 +317073,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 404,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330106",
-        "poiId": "B0IUJMJS8M"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85153381",
       "location": {
@@ -317238,10 +317238,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330113",
-        "poiId": "B0FFKSYP8Z"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "location": {
         "lng": 120.304925,
@@ -317398,7 +317398,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -339464,7 +339464,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -339587,10 +339587,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0J6A6RSSB"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "4000100100",
       "location": {
@@ -339748,7 +339748,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -353057,7 +353057,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -361919,10 +361919,10 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0IA3ZT6DH"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13221825026;19357321022",
       "location": {
@@ -362078,10 +362078,10 @@
       },
       "recommendationRank": 691,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330110",
-        "poiId": "B0KGLANZRJ"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "13394946113",
       "location": {
@@ -368515,14 +368515,14 @@
         "reviewSample": 7,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 733,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330102",
-        "poiId": "B0FFGAR14I"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-86697681",
       "location": {
@@ -368678,7 +368678,7 @@
       },
       "recommendationRank": 734,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -368801,7 +368801,7 @@
       },
       "recommendationRank": 735,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -368924,7 +368924,7 @@
       },
       "recommendationRank": 736,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -375525,7 +375525,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -386564,14 +386564,14 @@
         "reviewSample": 6.5,
         "featuredDishes": 15,
         "sources": 5,
-        "freshness": 8.9
+        "freshness": 8.8
       },
       "recommendationRank": 855,
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
-        "adcode": "330105",
-        "poiId": "B0FFKIZKYX"
+        "adcode": "",
+        "note": "高德未收录同名门店，保留待抽查"
       },
       "tel": "0571-85232097",
       "location": {
@@ -393316,7 +393316,7 @@
         "notes": "仅保留来源页面明确标注的人均金额；不同平台金额并列展示。"
       },
       "locationCheck": {
-        "checkedAt": "2026-12-02",
+        "checkedAt": "2026-12-03",
         "via": "amap-adcode",
         "adcode": "",
         "note": "高德未收录同名门店，保留待抽查"
@@ -474555,7 +474555,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1509
     },
@@ -484324,7 +484324,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1591
     },
@@ -484408,7 +484408,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1592
     },
@@ -485379,7 +485379,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1601
     },
@@ -486624,7 +486624,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1612
     },
@@ -487151,7 +487151,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1617
     },
@@ -487319,7 +487319,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1619
     },
@@ -495345,7 +495345,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1685
     },
@@ -501035,7 +501035,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1733
     },
@@ -501598,7 +501598,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1738
     },
@@ -502515,7 +502515,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1746
     },
@@ -505972,7 +505972,7 @@
         "reviewSample": 0,
         "featuredDishes": 0,
         "sources": 5,
-        "freshness": 10
+        "freshness": 9.9
       },
       "recommendationRank": 1775
     },
